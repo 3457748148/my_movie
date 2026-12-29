@@ -1,0 +1,14 @@
+{
+  "sites": [
+    {
+      "key": "tears_of_steel_4k",
+      "name": "Tears of Steel 4K（Wikimedia Commons）",
+      "type": 1,
+      "api": "m3u_vod://tears-of-steel-4k",
+      "ext": "#EXTM3U\n# Source: Blender Foundation; Wikimedia Commons; CC BY 3.0\n#EXTINF:-1 group-title=\"4K开放电影\" tvg-name=\"Tears of Steel\",Tears of Steel (4K 3840x1714)\nhttps://upload.wikimedia.org/wikipedia/commons/1/10/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm"
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": []
+}
